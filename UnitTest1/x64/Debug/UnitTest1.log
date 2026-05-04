@@ -1,0 +1,9 @@
+﻿  Account.cpp
+C:\Users\epicp\source\repos\pr3.3 G\pr3.3 G\Account.cpp(135,23): warning C4244: 'initializing': conversion from 'double' to '__int64', possible loss of data
+C:\Users\epicp\source\repos\pr3.3 G\pr3.3 G\Account.cpp(136,18): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  Date.cpp
+  Object.cpp
+  UnitTest1.cpp
+  Generating Code...
+     Creating library C:\Users\epicp\source\repos\pr3.3 G\x64\Debug\UnitTest1.lib and object C:\Users\epicp\source\repos\pr3.3 G\x64\Debug\UnitTest1.exp
+  UnitTest1.vcxproj -> C:\Users\epicp\source\repos\pr3.3 G\x64\Debug\UnitTest1.dll
